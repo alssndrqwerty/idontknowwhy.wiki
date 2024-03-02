@@ -1,2 +1,2 @@
 Welcome to the idontknowwhy wiki!
-Hi.
+IT wiki web:   _-_-_
